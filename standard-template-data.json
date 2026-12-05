@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-04T08:11:50.726541465Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-05T09:47:36.379486156Z",
     "templateType": "trip_j",
     "propertyId": "6abdd805-9a38-4a65-b582-b8c79c3dbfbb",
     "homepageId": "01a23fef-822e-7d79-8642-e5abf7dd5aa1"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n\n[개별바베큐]\n- 이용 장소: 개별 숯불 바베큐\n- 이용 요금: 2인 기준 20,000원 (1인 추가 5,000원) (1박기준/현장결제)\n- 이용 시간: 입실후~22:00\n- 제공 구성: 숯, 그릴, 집게, 가위 등\n※ 숯/그릴 개인지참 불가\n\n[공용수영장]\n- 운영 기간: 2026년 5월 20일 ~ 2026년 9월 5일\n- 이용 요금: 무료\n- 이용 복장: 수영복 착용 권장\n※ 이용 시간: 09:00~일몰시간\n※ 다이빙 절대 금지\n\n[개별수영장]\n- 운영 기간: 사계절\n- 이용 시간: 입실후~22:00\n- 이용 복장: 수영복 착용 권장\n※ 1층 산책 객실: 미온수(30℃) 사용료 50,000원 / 냉수 무료\n※ 2층 하늘 객실: 미온수(30℃) 사용료 30,000원 / 냉수 무료\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 편의점: GS25 가평더베이점 (차량 2분)\n- 마트: 하나로마트 가평농협자라섬점 (차량 12분)\n- 남이섬 4.5km / 차량 6분\n- 자라섬 9.5km / 차량 15분\n- 아침고요수목원 30km / 차량 40분\n\n[주차장]\n- 주차장 보유 \n- 주차 대수 정보: 객실당 2대 주차 가능\n- 전기차 충전소 구비\n\n[픽업]\n- 픽업 장소: 조은마트",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n- 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n\n[개별바베큐]\n- 이용 장소: 개별 숯불 바베큐\n- 이용 요금: 2인 기준 20,000원 (1인 추가 5,000원) (1박기준/현장결제)\n- 이용 시간: 입실후~22:00\n- 제공 구성: 숯, 그릴, 집게, 가위 등\n※ 숯/그릴 개인지참 불가\n\n[공용수영장]\n- 운영 기간: 2026년 5월 20일 ~ 2026년 9월 5일\n- 이용 요금: 무료\n- 이용 복장: 수영복 착용 권장\n※ 이용 시간: 09:00~일몰시간\n※ 다이빙 절대 금지\n\n[개별수영장]\n- 운영 기간: 사계절\n- 이용 시간: 입실후~22:00\n- 이용 복장: 수영복 착용 권장\n※ 1층 산책 객실: 미온수(30℃) 사용료 50,000원 / 냉수 무료\n※ 2층 하늘 객실: 미온수(30℃) 사용료 30,000원 / 냉수 무료\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 편의점: GS25 가평더베이점 (차량 2분)\n- 마트: 하나로마트 가평농협자라섬점 (차량 12분)\n- 남이섬 4.5km / 차량 6분\n- 자라섬 9.5km / 차량 15분\n- 아침고요수목원 30km / 차량 40분\n\n[주차장]\n- 주차장 보유 \n- 주차 대수 정보: 객실당 2대 주차 가능\n- 전기차 충전소 구비\n\n[픽업]\n- 픽업 장소: 조은마트",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -407,7 +407,7 @@
           {
             "id": "749e7e0f-bc78-416f-bc94-c479c5da2896",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/h0H4UEKYIFx2.jpg",
-            "sortOrder": 0,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -417,7 +417,7 @@
           {
             "id": "c19210e2-a6f9-4ad7-82ff-e7f8960389b9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/Hgv10NzdI8KS.jpg",
-            "sortOrder": 0,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -425,7 +425,7 @@
           {
             "id": "d97c306a-54f5-4108-9445-e56cdf176497",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/hBM0NVKQuZpf.jpg",
-            "sortOrder": 1,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -433,7 +433,7 @@
           {
             "id": "7deaa0b4-d31e-4f9d-8183-cb49784ffe95",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/03/e16zV9cwaTIp.jpg",
-            "sortOrder": 2,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -441,7 +441,7 @@
           {
             "id": "7a09e697-a27b-4494-935e-8036f237e7d3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/03/85EH7gRS34yf.jpg",
-            "sortOrder": 3,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -449,7 +449,7 @@
           {
             "id": "5ce1c553-0d03-4732-bd68-c118668da073",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/Hvr3OX1cW2pM.jpg",
-            "sortOrder": 4,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -457,7 +457,7 @@
           {
             "id": "e8ae4e51-193f-4ef9-a868-875f40f2c92e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/fd5rci0OmPaM.jpg",
-            "sortOrder": 5,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -465,7 +465,7 @@
           {
             "id": "96c896a3-49d9-4449-a9b1-62ee4c070880",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/CVboGS5qelaE.jpg",
-            "sortOrder": 6,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -473,7 +473,7 @@
           {
             "id": "a87844f6-ce2e-4c77-af8c-e71556df1689",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/eR0kaGhZM7Vo.jpg",
-            "sortOrder": 7,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -481,7 +481,7 @@
           {
             "id": "49b63c6b-4d72-48ba-ad70-f274bc3669a5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/WJaxVzZFuMqp.jpg",
-            "sortOrder": 8,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -489,7 +489,7 @@
           {
             "id": "248a1cb4-f360-45e4-966a-911e8bac35bb",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/afIW9D1tgbKm.jpg",
-            "sortOrder": 9,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -497,7 +497,7 @@
           {
             "id": "e5cf7f41-e809-4068-9386-4e97529aec38",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/bT8KBM1yUsDV.jpg",
-            "sortOrder": 10,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -505,7 +505,7 @@
           {
             "id": "e9628a74-d589-49e3-8c3a-c74806e24888",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/68RbpgONfQF2.jpg",
-            "sortOrder": 11,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -513,7 +513,7 @@
           {
             "id": "db149abc-9ae7-4ed8-ae42-348e7812c222",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/hH0KMqrv1BYw.jpg",
-            "sortOrder": 12,
+            "sortOrder": 14,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -521,7 +521,7 @@
           {
             "id": "4e09622f-73c8-4389-a7a7-ec7fd0867a6c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/9dW5rqUJtcns.jpg",
-            "sortOrder": 13,
+            "sortOrder": 15,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -529,7 +529,7 @@
           {
             "id": "aa49de7f-bafc-424e-8554-b7074e815398",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2025/08/01/YV5EFgITjz76.jpg",
-            "sortOrder": 14,
+            "sortOrder": 16,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -537,7 +537,7 @@
           {
             "id": "611259e9-2cd6-4dea-8bb0-2dd2c8c2d2a6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2025/08/01/v2bgq4DWOVhw.jpg",
-            "sortOrder": 15,
+            "sortOrder": 17,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -545,7 +545,7 @@
           {
             "id": "2d1f9d0e-35cf-4e9f-9ff0-327e5c69c6c8",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/03/VX2uW3LH4ivO.jpg",
-            "sortOrder": 16,
+            "sortOrder": 18,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -553,7 +553,7 @@
           {
             "id": "6f6ce33e-0686-4490-8cc6-de1b21516aed",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/MlSuaTkJWICz.jpg",
-            "sortOrder": 17,
+            "sortOrder": 19,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -561,7 +561,7 @@
           {
             "id": "4f3d5755-32d9-4b6c-aece-01c45137e5a1",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/03/kNWg20JbGUBn.jpg",
-            "sortOrder": 18,
+            "sortOrder": 20,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -569,7 +569,7 @@
           {
             "id": "1d9bc4f0-e395-47bb-9ca4-db1d87e11a85",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/uWoCvdgDiSZp.jpg",
-            "sortOrder": 19,
+            "sortOrder": 21,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -577,7 +577,7 @@
           {
             "id": "fb0ca49b-c473-4aa1-8559-bac438219614",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2023/02/17/GhHy7z3ucsvZ.jpg",
-            "sortOrder": 20,
+            "sortOrder": 22,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -1991,9 +1991,73 @@
                 "title": "풀빌라소개",
                 "images": [
                   {
-                    "id": "01a23fef-c9ce-7596-90f7-0e3c3fc62cce",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796368993059-y8gy72jf16.webp",
+                    "id": "01a2459a-1044-7f6f-8370-05d2b4b48bf0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046243-m6floog4xe.webp",
                     "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-0ff5-7276-b9ed-4b8d5e52392c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046242-uslb0zco07.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-0ee7-7b4b-a833-a52f41f77cd3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046278-ur2j10jq80.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-0fa3-7dfa-b2c0-f57bab74c7ec",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046251-39sg9u9e02.webp",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-0a58-7b24-8d79-711ddad9b9d5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046314-a5wv7smrkl.webp",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-0c79-77c9-8d1a-387f35d1325b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046246-r8inr4xvaa.webp",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-07c3-73de-ae3e-6f300697bdfa",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046249-qqqtjfnaym.webp",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-056e-7b89-bfb6-39d4ee8a04b6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046279-be2y1elx0r.webp",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2459a-01e7-75b7-8531-dae9c0933ab6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a23fef-822e-7d79-8642-e5abf7dd5aa1/main_hero/1796464046250-t9f9ofps51.webp",
+                    "sortOrder": 8,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
